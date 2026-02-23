@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>土味情话生成器</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        body{
+            font-family:Arial,sans-serif;
+            background:#ffeff5;
+            max-width:400px;
+            margin:30px auto;
+            padding:0 20px;
+        }
+        .box{
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+        h1{
+            color:#ff4d80;
+            margin-bottom:20px;
+            font-size:24px;
+        }
+        .content{
+            min-height:100px;
+            padding:20px;
+            background:#fdf0f5;
+            border-radius:15px;
+            margin:20px 0;
+            font-size:18px;
+            line-height:1.6;
+            color:#333;
+        }
+        button{
+            background:#ff4d80;
+            color:white;
+            border:none;
+            padding:15px 30px;
+            border-radius:50px;
+            font-size:18px;
+            cursor:pointer;
+            width:100%;
+        }
+        button:active{
+            background:#e63968;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>❤️ 土味情话生成器</h1>
+        <div class="content" id="text">点击按钮生成情话</div>
+        <button onclick="getLove()">生成一句</button>
+    </div>
+
+    <script>
+        const list = [
+            "你知道我想喝什么吗？我想呵护你。",
+            "我觉得你特别像一款游戏——我的世界。",
+            "我的心不在左边，在你那边。",
+            "我想在你那买块地，你的死心塌地。",
+            "遇到你之后，我再也没吃过糖，因为你太甜了。",
+            "你知道什么酒最甜吗？和你的天长地久。",
+            "你今天有点怪，怪可爱的。",
+            "莫文蔚的阴天，孙燕姿的雨天，都不如你和我聊天。",
+            "我对你的爱，就像拖拉机上山，轰轰烈烈。",
+            "你闻到什么味道了吗？你一出来，空气都是甜的。"
+        ];
+
+        function getLove() {
+            const random = Math.floor(Math.random() * list.length);
+            document.getElementById("text").innerText = list[random];
+        }
+    </script>
+</body>
